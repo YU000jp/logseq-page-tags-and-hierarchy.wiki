@@ -1,3 +1,5 @@
+Place page tags and hierarchy or references in non-standard positions. Choose from several modes.
+
 # Wide view mode [#24](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/issues/24) 🆕
 
 - Place page-tags and page-hierarchy, linked references, unlinked references side by side with content of the page.
