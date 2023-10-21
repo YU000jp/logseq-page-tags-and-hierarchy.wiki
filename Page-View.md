@@ -1,30 +1,34 @@
-Place page tags and hierarchy or references in non-standard positions. Choose from several modes.
+Page Tags and Hierarchy are included at the end of the page content by default. This plugin provides three non-standard modes for placing them.
 
-# Wide view mode [#24](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/issues/24) 🆕
+Three Modes
+  1. Side Mode
+     > Display on the right side, separating that space.
+  2. Bottom Mode
+     > Display inconspicuously at the bottom right. Minimal impact on the page content.
+  3. Wide View Mode ⚠️Logseq v0.9.11 or later
+     > Display accompanying content, such as Linked References, vertically to the right of the page content. The plugin's own table of contents feature is also available.
 
-- Place page-tags and page-hierarchy, linked references, unlinked references side by side with content of the page.
-  - *require scroll to right space
-  - If workspace is small, zoom in or open it in the right sidebar
-  - Logseq v0.9.11 or later ⚠️
- 
-  > For Journals >> [Column Layout plugin](https://github.com/YU000jp/Logseq-column-Layout)
+## Side Mode
 
-  ![image](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/assets/111847207/f6b2c0d0-85bd-4629-9da9-ecc6940f2387)
+> Display on the right side, separating that space.
 
-## Table of Contents in a page (Wide view mode only) [#32](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/issues/32) 🆕
+![Image](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/assets/111847207/641562cf-d7ac-40f6-805b-9e74377daa3c)
 
-- Use the Markdown of Header (`# `) (`## `) (`### `) (`#### `) (`#### `) (`##### `)
+## Bottom Mode
 
-  ![WideViewMode-Toc](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/assets/111847207/995487f5-66b1-4dc5-8556-242ccb5120de)
+> Display inconspicuously at the bottom right.
 
-# Side mode
+![Image](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/assets/111847207/96aabe66-9f72-45ae-aa16-dce949c063b2)
 
-- Place page-tags and page-hierarchy side by side with content of the page.
+## Wide View Mode
 
-  ![image](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/assets/111847207/641562cf-d7ac-40f6-805b-9e74377daa3c)
+> Requires scrolling to the right, so it may not be suitable if you don't have a tilt-compatible mouse.
+- Display Linked References, Page Tags, and page hierarchy vertically to the right of the page content.
+  > Some blocks may have limited workspace. In such cases, zoom in on the block or open it in the right sidebar (while holding Shift).
 
-# Bottom mode
+![Image](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/assets/111847207/f6b2c0d0-85bd-4629-9da9-ecc6940f2387)
 
-- Place to bottom
+Table of Contents Feature
+  - Use Markdown headers (`# `) (`## `) (`### `) (`#### `) (`#### `) (`##### `)
 
-  ![image](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/assets/111847207/96aabe66-9f72-45ae-aa16-dce949c063b2)
+![Wide View Mode - Table of Contents](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/assets/111847207/995487f5-66b1-4dc5-8556-242ccb5120de)
