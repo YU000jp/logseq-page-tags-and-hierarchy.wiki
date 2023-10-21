@@ -6,7 +6,7 @@ Three Modes
   2. Bottom Mode
      > Display inconspicuously at the bottom right. Minimal impact on the page content.
   3. Wide View Mode ⚠️Logseq v0.9.11 or later
-     > Display accompanying content, such as Linked References, vertically to the right of the page content. The plugin's own table of contents feature is also available.
+     > Display accompanying content, such as Linked References, vertically to the right of the page content. This plugin's own table of contents feature is also available.
 
 ## Side Mode
 
