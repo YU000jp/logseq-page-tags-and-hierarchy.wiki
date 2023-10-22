@@ -40,3 +40,5 @@
   - Markdownヘッダー（`# `）（`## `）（`### `）（`#### `）（`#### `）（`##### `）を使用します。
 
 ![ワイドビューモード - 目次](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/assets/111847207/995487f5-66b1-4dc5-8556-242ccb5120de)
+
+---
