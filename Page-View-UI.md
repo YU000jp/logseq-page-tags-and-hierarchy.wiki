@@ -18,11 +18,15 @@ Three Modes
 
 ![Image](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/assets/111847207/641562cf-d7ac-40f6-805b-9e74377daa3c)
 
+---
+
 ## Bottom Mode
 
 > Display inconspicuously at the bottom right.
 
 ![Image](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/assets/111847207/96aabe66-9f72-45ae-aa16-dce949c063b2)
+
+---
 
 ## Wide View Mode
 
@@ -36,3 +40,5 @@ Table of Contents Feature
   - Use Markdown headers (`# `) (`## `) (`### `) (`#### `) (`#### `) (`##### `)
 
 ![Wide View Mode - Table of Contents](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/assets/111847207/995487f5-66b1-4dc5-8556-242ccb5120de)
+
+---
