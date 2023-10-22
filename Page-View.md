@@ -8,6 +8,10 @@ Three Modes
   3. Wide View Mode ⚠️Logseq v0.9.11 or later
      > Display accompanying content, such as Linked References, vertically to the right of the page content. This plugin's own table of contents feature is also available.
 
+**In plugin settings, select a mode.**
+
+---
+
 ## Side Mode
 
 > Display on the right side, separating that space.
