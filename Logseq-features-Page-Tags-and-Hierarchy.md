@@ -2,6 +2,8 @@
 
 Logseq features Page Tags and Hierarchies, which are useful for organizing pages into groups.
 
+---
+
 ## Page Tags
 
 - Example: `tags:: [[Page A]], [[Page B]]`
@@ -30,6 +32,8 @@ Links
  1. [Properties (docs.logseq.com)](https://docs.logseq.com/#/page/properties)
  2. [Page Links vs. Tags in Logseq](https://aryansawhney.com/pages/page-links-vs-tags-in-logseq/#special-case-page-tags)
 
+---
+
 ## Hierarchy
 
 - Example: `Parent Page/Child Page`
@@ -52,3 +56,5 @@ Logseq's hierarchy feature allows you to group pages at different levels by addi
 
 Link
  1. [How to Use Namespaces](https://www.logseqmastery.com/blog/logseq-namespaces)
+
+---
