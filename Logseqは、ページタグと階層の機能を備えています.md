@@ -1,6 +1,8 @@
 Logseq は、ページタグ と 階層 の機能を備えています。これらはページをグループごとに整理するのに、役立ちます。
 
-## ページタグ
+---
+
+## ページタグ Page-tags
 
 - 例: 「`tags:: [[ページA]], [[ページB]]`」
 
@@ -28,7 +30,9 @@ Logseq は、ページタグ と 階層 の機能を備えています。これ�
  1. [プロパティ（docs.logseq.com）](https://docs.logseq.com/#/page/properties)
  2. [ページリンク対タグ](https://aryansawhney.com/pages/page-links-vs-tags-in-logseq/#special-case-page-tags)
 
-## 階層（名前空間）
+---
+
+## 階層 Hierarchy
 
 - 例： 「`親ページ/子ページ`」
 
@@ -50,3 +54,5 @@ Logseqの階層機能は、ページ名にスラッシュ「/」をつけて、�
 
 リンク (英語)
  1. [名前空間の使用方法](https://www.logseqmastery.com/blog/logseq-namespaces)
+
+---
