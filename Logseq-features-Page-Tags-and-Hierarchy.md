@@ -1,3 +1,4 @@
+> Hierarchy is also called namespaces.
 Logseq features Page Tags and Hierarchies, which are useful for organizing pages into groups.
 
 ## Page Tags
@@ -28,7 +29,7 @@ Links
  1. [Properties (docs.logseq.com)](https://docs.logseq.com/#/page/properties)
  2. [Page Links vs. Tags in Logseq](https://aryansawhney.com/pages/page-links-vs-tags-in-logseq/#special-case-page-tags)
 
-## Hierarchies (Namespaces)
+## Hierarchy
 
 - Example: `Parent Page/Child Page`
 
