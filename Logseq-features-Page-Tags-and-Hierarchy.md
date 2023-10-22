@@ -1,5 +1,3 @@
-> Hierarchy is also called namespaces.
-
 Logseq features Page Tags and Hierarchy, which are useful for organizing pages into groups.
 
 ---
@@ -53,6 +51,8 @@ Logseq's hierarchy feature allows you to group pages at different levels by addi
         > In that case, you would need to change the parent page name, and all its subpages' names will be updated as well.
   1. Linked references to child pages are included in the parent page's "Linked References."
      > This can be an advantage or disadvantage. Too much information can dilute the effect.
+  1. Hierarchy is also called "namespaces".
+
 
 Link
  1. [How to Use Namespaces](https://www.logseqmastery.com/blog/logseq-namespaces)
