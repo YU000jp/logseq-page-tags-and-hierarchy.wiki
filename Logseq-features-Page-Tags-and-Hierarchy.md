@@ -1,6 +1,6 @@
 > Hierarchy is also called namespaces.
 
-Logseq features Page Tags and Hierarchies, which are useful for organizing pages into groups.
+Logseq features Page Tags and Hierarchy, which are useful for organizing pages into groups.
 
 ---
 
