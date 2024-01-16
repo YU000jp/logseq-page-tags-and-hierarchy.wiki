@@ -1,11 +1,11 @@
 Page Tags and Hierarchy are included at the end of the page content by default. This plugin provides three non-standard modes for placing them.
 
-Three Modes
+Three Modes ⚠️Logseq v0.9.11 or later
   1. Side Mode
      > Display on the right side, separating that space.
   2. Bottom Mode
      > Display inconspicuously at the bottom right. Minimal impact on the page content.
-  3. Wide View Mode ⚠️Logseq v0.9.11 or later
+  3. Wide View Mode
      > Display accompanying content, such as Linked References, vertically to the right of the page content. This plugin's own table of contents feature is also available.
 
 **In plugin settings, select a mode.**
