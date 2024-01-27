@@ -1,6 +1,6 @@
 Page Tags and Hierarchy are included at the end of the page content by default. This plugin provides three non-standard modes for placing them.
 
-Three Modes ⚠️Logseq v0.9.11 or later
+Three Modes
   1. Side Mode
      > Display on the right side, separating that space.
   2. Bottom Mode
