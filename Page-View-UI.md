@@ -37,7 +37,7 @@ Three Modes
 ![Image](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/assets/111847207/f6b2c0d0-85bd-4629-9da9-ecc6940f2387)
 
 Table of Contents Feature
-  - Use Markdown headers (`# `) (`## `) (`### `) (`#### `) (`#### `) (`##### `)
+  - For Markdown headers (`# `) (`## `) (`### `) (`#### `) (`#### `) (`##### `)
 
 ![Wide View Mode - Table of Contents](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/assets/111847207/995487f5-66b1-4dc5-8556-242ccb5120de)
 
