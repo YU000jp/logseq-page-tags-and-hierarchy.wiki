@@ -53,7 +53,7 @@ The hierarchy feature in Logseq allows you to group pages at different levels by
 
 ### Example:
 ```
-Parent Page/Child Page
+Parent Page/Sub Page
 ```
 
 ### How to Create Pages with Hierarchies
@@ -67,12 +67,12 @@ Logseq/Plugin
 
 ### Notes:
 
-1. You don’t need an existing parent page. If you start with a child page, the parent page will be created automatically (and will be empty).
+1. You don’t need an existing parent page. If you start with a sub page, the parent page will be created automatically (and will be empty).
 2. You can use hierarchies when creating new pages using links.
    - If a page name at any hierarchy level contains a space, enclose it in `[[]]` to ensure correct page creation.
 3. Avoid making hierarchies too deep, as it can become hard to manage if changes are needed later.
    - Consider that tags may change in the future. If you change the parent page name, all its subpages’ names will be updated as well.
-4. Linked references to child pages are included in the parent page's "Linked References," which can be both an advantage and a disadvantage.
+4. Linked references to sub pages are included in the parent page's "Linked References," which can be both an advantage and a disadvantage.
 5. Hierarchy is also referred to as "namespaces."
 
 ### Useful Link:
