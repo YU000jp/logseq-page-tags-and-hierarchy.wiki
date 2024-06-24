@@ -53,7 +53,7 @@ Logseqの階層機能を使うと、ページ名にスラッシュ`/`を追加�
 
 ### 例：
 ```
-Parent Page/Child Page
+Parent Page/Sub Page
 ```
 
 ### 階層を使ったページの作成方法
