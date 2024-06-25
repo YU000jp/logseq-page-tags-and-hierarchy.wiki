@@ -36,6 +36,6 @@ Utilize the full screen width to display tags, Linked References, and hierarchy 
 
 ### Table of Contents Feature
 
-This option also includes a table of contents for Markdown headers (`#`, `##`, `###`, `####`, `#####`).
+A table of contents for Markdown headers (#, ###, ####, ####, #####) is available.
 
 ![Wide View Placement - Table of Contents](https://github.com/YU000jp/logseq-page-tags-and-hierarchy/assets/111847207/995487f5-66b1-4dc5-8556-242ccb5120de)
