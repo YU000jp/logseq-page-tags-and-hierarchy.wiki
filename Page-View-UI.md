@@ -1,16 +1,12 @@
 ## Customizing Page Tags and Hierarchy Display
 
-By default, page tags and hierarchy appear at the end of the page content. This plugin offers different placement options:
+Logseq standard displays page-tags and hierarchy at the end of page content, but it is inconvenient to scroll to the end. This plugin provides placement options to eliminate that inconvenience:.
 
 ### Placement Options
+
 1. Right Side Placement (**side**)
-   - Display tags and hierarchy on the right side of the page, utilizing the space from top to bottom.
-
 2. Bottom Placement (**bottom**)
-   - Display tags and hierarchy as a fixed popup at the bottom. The display area is limited to show only a small amount.
-
 3. Wide View Layout (**wide view**)
-   - Utilize the full screen width to display tags, Linked References, and hierarchy vertically to the right of the page content. This option requires horizontal scrolling. If your workspace is small, zoom in on the block or open it in the right sidebar (while holding Shift).
 
 **To select a placement, go to the plugin settings.**
 
